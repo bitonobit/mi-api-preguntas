@@ -8,6 +8,12 @@ const port = process.env.PORT || 3000;
 // Permite solicitudes desde cualquier dominio (CORS)
 app.use(cors());
 
+// Agregar una ruta raíz para que muestre un mensaje o redirección
+app.get('/', (req, res) => {
+  res.send('API de Preguntas Activa. Visita /api/questions para ver las preguntas.');
+});
+
+
 // Ruta para obtener todas las preguntas
 app.get('/api/questions', (req, res) => {
   res.json(QUESTIONS);
