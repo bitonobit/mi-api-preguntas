@@ -18,6 +18,287 @@
       "La totalidad del impacto se determina en la fase de desecho."
     ],
     "answer": 2
+  },
+  {
+    "q": "¿Cuál de los siguientes términos describe un proceso clave en la gestión de residuos que implica la conversión de productos usados en nuevos productos de similar calidad y funcionalidad, incluyendo el desmontaje, limpieza y reparación de componentes?",
+    "options": [
+      "Reciclaje",
+      "[translate:Remanufactura]",
+      "Valorización energética",
+      "Distribución"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "¿Dentro de la jerarquía de gestión de residuos, cuál de las siguientes opciones debe ser considerada la última, priorizando la reducción, reutilización, reparación y reciclaje?",
+    "options": [
+      "Remanufactura",
+      "Valorización energética",
+      "Conversión de materiales de residuos en materias primas",
+      "Recogida selectiva de residuos"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué Objetivo de Desarrollo Sostenible (ODS) está directamente relacionado con el principio de la Economía Circular de \"Garantizar modalidades de consumo y producción sostenibles\"?",
+    "options": [
+      "ODS 8: Trabajo decente y crecimiento económico",
+      "ODS 9: Industria, innovación e infraestructuras",
+      "ODS 11: Ciudades y comunidades sostenibles",
+      "ODS 12: Producción y consumo responsables"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "El modelo de negocio circular sugerido por ACCENTURE que fomenta la longevidad del producto al tener las empresas un interés en mantener y reparar los artículos (ofreciéndolos mediante arrendamiento o alquiler) se denomina:",
+    "options": [
+      "Cadena de Suministro Circular",
+      "Extensión de la Vida Útil del Producto",
+      "Plataformas de Compartición",
+      "Producto como Servicio"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "En la fase del modelo de Economía Circular denominada \"Distribución\", se mencionan prácticas como la utilización de embalajes sostenibles y reutilizables, y la:",
+    "options": [
+      "Implementación de procesos productivos eficientes que minimicen el consumo de energía.",
+      "Extracción de materias primas del medio ambiente.",
+      "Concienciación sobre la importancia de reparar y mantener productos.",
+      "Optimización de la logística para reducir el consumo de combustible y las emisiones."
+    ],
+    "answer": 3
+  },
+  {
+    "q": "¿Cuál es el caso real de una empresa canaria que se especializa en el desarrollo de soluciones para el sector hotelero y hostelero, cuyo producto principal (Buffet Waste) utiliza visión e inteligencia artificial para cuantificar e identificar el desperdicio alimentario?",
+    "options": [
+      "Aguas Minerales de Firgas",
+      "Hotel Tigaiga",
+      "Precious Plastic Gran Canaria",
+      "Visionary Hospitality"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "¿Qué estrategia utiliza la empresa de moda Nudie Jeans para operar en los bucles de mantenimiento, reutilización, restauración y reciclaje simultáneamente con sus vaqueros?",
+    "options": [
+      "Diseño de vaqueros para un uso a corto plazo.",
+      "Ofrecer reparaciones gratuitas en tiendas y enviar kits de reparación gratuitos a los clientes.",
+      "Incineración de los vaqueros desgastados sin posibilidad de reutilización.",
+      "Centrarse únicamente en la fase de producción intensiva en energía."
+    ],
+    "answer": 1
+  },
+  {
+    "q": "¿Cómo apoya la digitalización a la Economía Circular mediante tecnologías como la Identificación por Radiofrecuencia (RFID), códigos QR y blockchain?",
+    "options": [
+      "Impulsando la fabricación aditiva (impresión 3D).",
+      "Facilitando la venta a granel de los productos.",
+      "Reduciendo el costo de extracción de recursos vírgenes.",
+      "Permitiendo el seguimiento y trazabilidad de los materiales y productos a lo largo de toda la cadena de valor."
+    ],
+    "answer": 3
+  },
+  {
+    "q": "¿Cuál es la práctica arraigada del Modelo de Economía Lineal predominante durante gran parte del siglo XX?",
+    "options": [
+      "Un modelo que prioriza el reciclaje y la reutilización para mantener el valor de los materiales.",
+      "La conversión continua de productos usados en nuevos productos de similar calidad.",
+      "La extracción de materias primas, su transformación en productos, su uso y, finalmente, su eliminación.",
+      "El diseño de productos duraderos, fáciles de reparar y desmontar."
+    ],
+    "answer": 2
+  },
+  {
+    "q": "En el Modelo de Economía Circular, ¿qué porcentaje aproximado del impacto ambiental de un producto se calcula que se determina durante la fase inicial de Ecodiseño?",
+    "options": [
+      "Menos del 20%",
+      "Más del 80%",
+      "El 50% de las emisiones de CO2.",
+      "El 100% de la generación de residuos."
+    ],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el objetivo principal del Modelo de Economía Circular?",
+    "options": [
+      "Acelerar la extracción de recursos para satisfacer la demanda global.",
+      "Centrarse en la incineración de residuos para reducir el volumen en vertederos.",
+      "Mantener el valor de los materiales y productos durante el mayor tiempo posible.",
+      "Priorizar la producción a corto plazo para estimular el consumo rápido."
+    ],
+    "answer": 2
+  },
+  {
+    "q": "¿Qué hace el principio central de la Economía Circular que la diferencia del Modelo Lineal?",
+    "options": [
+      "Aumentar la velocidad de la producción para reducir costes.",
+      "Mantener el valor de los materiales y productos durante el mayor tiempo posible.",
+      "Simplificar la distribución a miles de kilómetros del lugar de producción.",
+      "Enfocarse primariamente en la extracción eficiente de materias primas vírgenes."
+    ],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la secuencia correcta del Modelo de Economía Lineal?",
+    "options": [
+      "Extracción, producción, uso y desecho.",
+      "Extracción, producción, consumo y reciclaje.",
+      "Diseño, uso, reciclaje y remanufactura.",
+      "Producción, consumo, desecho y reutilización."
+    ],
+    "answer": 0
+  },
+  {
+    "q": "¿Qué es el Ecodiseño?",
+    "options": [
+      "Un proceso de reciclaje avanzado.",
+      "Una fase inicial donde se considera la durabilidad y desmontaje del producto.",
+      "La eliminación de desechos tóxicos.",
+      "La producción masiva para reducir costos."
+    ],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué producto de lavandería reutilizable fomenta la economía circular?",
+    "options": [
+      "Botellas de plástico recicladas.",
+      "[translate:Paños reutilizables de tela para limpiar].",
+      "Envases de un solo uso.",
+      "Bolsas plásticas biodegradables."
+    ],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué hace la remanufactura en la economía circular?",
+    "options": [
+      "Transforma productos usados en nuevos productos de similar calidad y funcionalidad.",
+      "Convierte residuos en energía sólo.",
+      "Produce nuevos diseños a partir de materias primas vírgenes.",
+      "Descarta materiales contaminantes."
+    ],
+    "answer": 0
+  },
+  {
+    "q": "¿Cuál es el objetivo de la jerarquía de gestión de residuos?",
+    "options": [
+      "Maximizar la incineración para obtener energía.",
+      "Ordenar las estrategias desde la prevención hasta la eliminación de residuos.",
+      "Eliminar residuos sin separación.",
+      "Producir residuos para el reciclaje."
+    ],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué papel juega la digitalización en la economía circular?",
+    "options": [
+      "Permite la trazabilidad y seguimiento de materiales y productos.",
+      "Reduce los costos de la producción únicamente.",
+      "Facilita la eliminación rápida de productos usados.",
+      "Promueve la fabricación masiva sin control."
+    ],
+    "answer": 0
+  },
+  {
+    "q": "¿Qué implica el esquema que sigue la Economía Lineal, a diferencia de la Economía Circular?",
+    "options": [
+      "Mantenimiento, reutilización, restauración y reciclaje.",
+      "Ecodiseño, producción sostenible y consumo responsable.",
+      "Rediseñar, reutilizar, reparar y remanufacturar.",
+      "Extracción, producción, consumo y desecho."
+    ],
+    "answer": 3
+  },
+  {
+    "q": "¿Cuál es el objetivo principal de la Economía Circular en relación con el valor de los materiales y productos?",
+    "options": [
+      "Agilizar el proceso de desecho y vertido.",
+      "Promover la extracción acelerada de recursos naturales.",
+      "Centrarse únicamente en la valorización energética.",
+      "Mantener su valor durante el mayor tiempo posible."
+    ],
+    "answer": 3
+  },
+  {
+    "q": "¿Qué fase de la Economía Lineal a menudo implica un consumo significativo de energía y puede llevar a la degradación ambiental, según se describe en las fuentes?",
+    "options": [
+      "Desecho (vertido o incineración).",
+      "Producción (manufactura).",
+      "Distribución.",
+      "Extracción de recursos."
+    ],
+    "answer": 1
+  },
+  {
+    "q": "¿Cómo se llama el proceso que se inicia en la fase de diseño de un producto, donde se considera su ciclo de vida completo para que sea duradero, fácil de reparar, desmontar y reciclar?",
+    "options": [
+      "Remanufactura.",
+      "Ecodiseño.",
+      "Gestión de residuos.",
+      "Simbiosis industrial."
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Según los cálculos mencionados, ¿qué porcentaje del impacto ambiental de un producto se determina durante su fase de diseño?",
+    "options": [
+      "Aproximadamente el 50%.",
+      "Menos del 20%.",
+      "Más del 80%.",
+      "El 65%."
+    ],
+    "answer": 2
+  },
+  {
+    "q": "¿Qué modelo de negocio circular, sugerido por la consultora ACCENTURE, implica que las empresas ofrezcan sus productos como servicios, arrendándolos o alquilándolos a los clientes?",
+    "options": [
+      "Cadena de Suministro Circular.",
+      "Producto como Servicio.",
+      "Plataformas de Compartición.",
+      "Extensión de la Vida Útil del Producto."
+    ],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos Objetivos de Desarrollo Sostenible (ODS) fueron aprobados por la Asamblea General de Naciones Unidas en la Agenda 2030?",
+    "options": [
+      "12 ODS.",
+      "10 ODS.",
+      "17 ODS.",
+      "169 metas."
+    ],
+    "answer": 2
+  },
+  {
+    "q": "¿Cuál es el número y nombre del ODS que busca específicamente garantizar modalidades de consumo y producción sostenibles?",
+    "options": [
+      "ODS 13: Acción por el clima.",
+      "ODS 8: Trabajo decente y crecimiento económico.",
+      "ODS 9: Industria, innovación e infraestructuras.",
+      "ODS 12: Producción y consumo responsables."
+    ],
+    "answer": 3
+  },
+  {
+    "q": "¿Cuál es el nombre de la empresa canaria de caso real que transforma residuos plásticos en recursos, buscando una metodología que permita el reciclaje masivo de plásticos domésticos?",
+    "options": [
+      "Aguas Minerales de Firgas.",
+      "Hotel Tigaiga.",
+      "Visionary Hospitality.",
+      "Precious Plastic Gran Canaria."
+    ],
+    "answer": 3
+  },
+  {
+    "q": "¿Cuál de las siguientes tecnologías digitales puede utilizarse para rastrear materiales y productos a lo largo de toda la cadena de valor circular, ayudando a garantizar su trazabilidad?",
+    "options": [
+      "Simulación y modelado digital.",
+      "Fabricación aditiva (impresión 3D).",
+      "Inteligencia Artificial (IA) en la gestión de residuos.",
+      "Identificación por radiofrecuencia (RFID)."
+    ],
+    "answer": 3
   }
+
    
 ]
